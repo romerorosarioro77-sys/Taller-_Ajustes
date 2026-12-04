@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller de Ajustes | Expo Técnica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Encabezado con estilo Industrial -->
+        <!-- ENCABEZADO CON LOGO INSTITUCIONAL -->
+    <header class="hero">
+        <!-- Engranajes de fondo -->
+        <div class="hero-gears" aria-hidden="true">
+            <svg class="gear-spin-cw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/>
+            </svg>
+        </div>
+
+        <!-- INSIGNIA DE LA ESCUELA TÉCNICA -->
+        <div class="school-brand">
+            <div class="logo-ring">
+                <img src="media/logo_escuela.png" alt="Logo Escuela Técnica">
+            </div>
+            <div class="school-info">
+                <span class="school-tag">EXPO TÉCNICA 2026</span>
+                           </div>
+        </div>
+
+        <h1>TALLER DE <span>AJUSTES</span></h1>
+        <p>Fabricación artesanal de palitas metálicas y mecanizado manual de precisión</p>
+        
+        <div class="specs-bar">
+            <div class="spec-item">
+                <span class="spec-val">Chapa N°18</span>
+                <span class="spec-lbl">Acero SAE 1010</span>
+            </div>
+            <div class="spec-item">
+                <span class="spec-val caliper-pulse">± 0.5 mm</span>
+                <span class="spec-lbl">Tolerancia</span>
+            </div>
+            <div class="spec-item">
+                <span class="spec-val">100%</span>
+                <span class="spec-lbl">Ajuste Manual</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="hazard-stripe"></div>
+
+    <!-- Navegación Flotante -->
+    <nav class="tabs">
+        <button class="tab-btn active" onclick="openTab('proceso', this)">
+            <span class="icon">📐</span> Proceso
+        </button>
+        <button class="tab-btn" onclick="openTab('videos', this)">
+            <span class="icon">🎬</span> Clips (15)
+        </button>
+        <button class="tab-btn" onclick="openTab('comparador', this)">
+            <span class="icon">⚡</span> Antes/Después
+        </button>
+    </nav>
+
+    <!-- PESTAÑA 1: LÍNEA DE TIEMPO INDUSTRIAL -->
+    <section id="proceso" class="section active">
+        <div class="timeline">
+            
+            <!-- Etapa 1 -->
+            <div class="timeline-item">
+                <div class="timeline-dot">01</div>
+                <div class="step-card">
+                    <div class="step-header">
+                        <h3>Trazado y Medición</h3>
+                        <span class="tool-tag">Calibre • Punta de trazar</span>
+                    </div>
+                    <div class="step-gallery">
+                        <div class="img-wrap" onclick="openModal(this.querySelector('img').src, 'Plegado a 90° de pestañas laterales')">
+    <img src="media/foto1.jpeg" alt="Plegado de bordes">
+    <span class="zoom-hint">🔍 Ampliar</span>
+</div>
+
+                        <div class="img-wrap" onclick="openModal(this.querySelector('img').src, 'Plegado a 90° de pestañas laterales')">
+    <img src="media/foto2.jpeg" alt="Plegado de bordes">
+    <span class="zoom-hint">🔍 Ampliar</span>
+</div>
+
+                    </div>
+                    <p class="step-desc">Transferencia del plano técnico a la chapa metálica. Uso de escuadra de sombrero, regla metálica y granete para marcar centros de perforación.</p>
+                </div>
+            </div>
+
+            <!-- Etapa 2 -->
+            <div class="timeline-item">
+                <div class="timeline-dot">02</div>
+                <div class="step-card">
+                    <div class="step-header">
+                        <h3>Corte y Limado</h3>
+                        <span class="tool-tag">Morsa • Lima Bastarda/Fina</span>
+                    </div>
+                    <div class="step-gallery">
+                        <div class="img-wrap" onclick="openModal(this.querySelector('img').src, 'Plegado a 90° de pestañas laterales')">
+    <img src="media/foto3.jpeg" alt="Plegado de bordes">
+    <span class="zoom-hint">🔍 Ampliar</span>
+</div>
+
+                        <div class="img-wrap" onclick="openModal(this.querySelector('img').src, 'Plegado a 90° de pestañas laterales')">
+    <img src="media/foto4.jpeg" alt="Plegado de bordes">
+    <span class="zoom-hint">🔍 Ampliar</span>
+</div>
+
+                    </div>
+                    <p class="step-desc">Corte por desprendimiento de viruta y cizallado. Eliminación de filos cortantes y ajuste dimensional mediante limado plano y cruzado.</p>
+                </div>
+            </div>
+
+            <!-- Etapa 3 -->
+            <div class="timeline-item">
+                <div class="timeline-dot">03</div>
+                <div class="step-card">
+                    <div class="step-header">
+                        <h3>Plegado y Agujereado</h3>
+                        <span class="tool-tag">Plegadora • Taladro de banco</span>
+                    </div>
+                    <div class="step-gallery">
+                        <div class="img-wrap" onclick="openModal(this.querySelector('img').src, 'Plegado a 90° de pestañas laterales')">
+    <img src="media/foto5.jpeg" alt="Plegado de bordes">
+    <span class="zoom-hint">🔍 Ampliar</span>
+</div>
+
+                        <div class="img-wrap" onclick="openModal(this.querySelector('img').src, 'Plegado a 90° de pestañas laterales')">
+    <img src="media/foto6.jpeg" alt="Plegado de bordes">
+    <span class="zoom-hint">🔍 Ampliar</span>
+</div>
+
+                    </div>
+                    <p class="step-desc">Conformado de los laterales a 90 grados para otorgar resistencia mecánica a la pala y taladrado calibrado para el soporte del mango.</p>
+                </div>
+            </div>
+
+            <!-- Etapa 4 -->
+            <div class="timeline-item">
+                <div class="timeline-dot">04</div>
+                <div class="step-card">
+                    <div class="step-header">
+                        <h3>Remachado y Acabado</h3>
+                        <span class="tool-tag">Remachadora • Tela esmeril</span>
+                    </div>
+                    <div class="step-gallery">
+                        <div class="img-wrap" onclick="openModal(this.querySelector('img').src, 'Plegado a 90° de pestañas laterales')">
+    <img src="media/foto7.jpeg" alt="Plegado de bordes">
+    <span class="zoom-hint">🔍 Ampliar</span>
+</div>
+
+                        <div class="img-wrap" onclick="openModal(this.querySelector('img').src, 'Plegado a 90° de pestañas laterales')">
+    <img src="media/foto8.jpeg" alt="Plegado de bordes">
+    <span class="zoom-hint">🔍 Ampliar</span>
+</div>
+
+                    </div>
+                    <p class="step-desc">Ensamble definitivo de piezas, pulido superficial para eliminar marcas de herramientas y protección anticorrosiva.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PESTAÑA 2: CLIPS DE TALLER (Se llenan automáticamente desde script.js) -->
+    <section id="videos" class="section">
+        <div class="section-intro">
+            <h2>Bitácora Audiovisual</h2>
+            <p>Toca cualquier clip para ver el trabajo en tiempo real dentro del taller.</p>
+        </div>
+        <div class="video-grid" id="videoGrid"></div>
+    </section>
+
+    <!-- PESTAÑA 3: COMPARADOR TÁCTIL DIRECTO -->
+    <section id="comparador" class="section">
+        <div class="section-intro">
+            <h2>Transformación del Material</h2>
+            <p>Arrastra el botón central hacia los costados para comparar el inicio y el resultado final.</p>
+        </div>
+
+       <div class="compare-box" id="compareBox">
+    <img src="media/despues.jpeg" alt="Pieza terminada" class="img-after">
+    <div class="img-before-wrap" id="beforeWrap">
+        <img src="media/antes.jfif" alt="Chapa en bruto" id="beforeImg">
+    </div>
+    <div class="slider-handle" id="sliderHandle">
+        <div class="handle-circle">↔</div>
+    </div>
+    <span class="badge-before">ANTES</span>
+    <span class="badge-after">TERMINADO</span>
+</div>
+
+    </section>
+
+    <!-- Modal Visor de Fotos -->
+    <div class="modal" id="imgModal" onclick="closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="close-btn" onclick="closeModal()">✕</button>
+            <img id="modalImg" src="" alt="Vista ampliada">
+            <p id="modalCaption"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+        <!-- PIE DE PÁGINA INSTITUCIONAL -->
+
+</body>
+
+
+    <!-- PIEZAS MECÁNICAS FLOTANTES EN EL FONDO (Animación continua) -->
+    <div class="bg-gears" aria-hidden="true">
+        <!-- Tuerca 1 -->
+        <svg class="floating-nut nut-1" viewBox="0 0 100 100">
+            <polygon points="50,5 90,27 90,73 50,95 10,73 10,27" fill="none" stroke="currentColor" stroke-width="6"/>
+            <circle cx="50" cy="50" r="22" fill="none" stroke="currentColor" stroke-width="5"/>
+        </svg>
+        <!-- Tuerca 2 -->
+        <svg class="floating-nut nut-2" viewBox="0 0 100 100">
+            <polygon points="50,5 90,27 90,73 50,95 10,73 10,27" fill="none" stroke="currentColor" stroke-width="6"/>
+            <circle cx="50" cy="50" r="22" fill="none" stroke="currentColor" stroke-width="5"/>
+        </svg>
+        <!-- Tuerca 3 -->
+        <svg class="floating-nut nut-3" viewBox="0 0 100 100">
+            <polygon points="50,5 90,27 90,73 50,95 10,73 10,27" fill="none" stroke="currentColor" stroke-width="6"/>
+            <circle cx="50" cy="50" r="22" fill="none" stroke="currentColor" stroke-width="5"/>
+        </svg>
+    </div>
+
+    <!-- ENCABEZADO CON ENGRANAJES EN MOVIMIENTO -->
+    <header class="hero">
+        <!-- Engranajes entrelazados girando en la esquina -->
+        <div class="hero-gears" aria-hidden="true">
+            <svg class="gear-spin-cw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/>
+            </svg>
+            <svg class="gear-spin-ccw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/>
+            </svg>
+        </div>
+
+        <div class="hero-badge"> • EXPO TÉCNICA • </div>
+        <h1>TALLER DE <span>AJUSTES</span></h1>
+        <p>Fabricación artesanal de palitas metálicas y mecanizado manual de precisión</p>
+        
+        <!-- Panel de Especificaciones con indicador animado -->
+        <div class="specs-bar">
+            <div class="spec-item">
+                <span class="spec-val">Chapa N°18</span>
+                <span class="spec-lbl">Acero SAE 1010</span>
+            </div>
+            <div class="spec-item">
+                <span class="spec-val caliper-pulse">± 0.5 mm</span>
+                <span class="spec-lbl">Tolerancia</span>
+            </div>
+            <div class="spec-item">
+                <span class="spec-val">100%</span>
+                <span class="spec-lbl">Ajuste Manual</span>
+            </div>
+        </div>
+    </header>
+    <div class="hazard-stripe"></div>
+
+</html>
